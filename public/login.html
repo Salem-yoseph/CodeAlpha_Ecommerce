@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — Vero Goods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+
+  <main id="main-content" class="auth-wrapper">
+    <div class="container" style="display:grid;place-items:center;">
+      <div class="auth-card">
+        <div style="text-align:center;margin-bottom:1.35rem;">
+          <h1 style="margin:0;font-size:1.55rem;letter-spacing:-0.03em;" id="auth-heading">Welcome back</h1>
+          <p style="margin:0.3rem 0 0;color:var(--ink-muted);font-size:0.92rem;" id="auth-subheading">
+            Sign in to check out faster and view your order history.
+          </p>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+          <button type="button" class="auth-tab active" role="tab" aria-selected="true" data-tab="login">Sign In</button>
+          <button type="button" class="auth-tab" role="tab" aria-selected="false" data-tab="register">Create Account</button>
+        </div>
+
+        <div id="auth-alert" role="alert" style="display:none;"></div>
+
+        <!-- Sign In Form -->
+        <form id="login-form" class="auth-form" novalidate>
+          <div class="field">
+            <label for="login-email">Email address</label>
+            <span id="login-email-hint" class="field-hint">Format: you@example.com</span>
+            <input
+              type="email"
+              id="login-email"
+              name="email"
+              class="input"
+              required
+              autocomplete="email"
+              placeholder="you@example.com"
+              aria-describedby="login-email-hint"
+              data-error="login-email-error"
+            />
+            <span id="login-email-error" class="error-msg">Enter a valid email address (e.g., you@example.com).</span>
+          </div>
+
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input
+              type="password"
+              id="login-password"
+              name="password"
+              class="input"
+              required
+              autocomplete="current-password"
+              placeholder="Enter your password"
+              data-error="login-password-error"
+            />
+            <span id="login-password-error" class="error-msg">Please enter your password.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="login-submit">Sign In</button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form" style="display:none;" novalidate>
+          <div class="field">
+            <label for="register-name">Full name</label>
+            <input
+              type="text"
+              id="register-name"
+              name="name"
+              class="input"
+              required
+              minlength="2"
+              autocomplete="name"
+              placeholder="Alex Rivera"
+              data-error="register-name-error"
+            />
+            <span id="register-name-error" class="error-msg">Please enter your full name (at least 2 characters).</span>
+          </div>
+
+          <div class="field">
+            <label for="register-email">Email address</label>
+            <span id="register-email-hint" class="field-hint">Format: you@example.com</span>
+            <input
+              type="email"
+              id="register-email"
+              name="email"
+              class="input"
+              required
+              autocomplete="email"
+              placeholder="you@example.com"
+              aria-describedby="register-email-hint"
+              data-error="register-email-error"
+            />
+            <span id="register-email-error" class="error-msg">Enter a valid email address (e.g., you@example.com).</span>
+          </div>
+
+          <div class="field">
+            <label for="register-password">Password</label>
+            <span id="register-password-hint" class="field-hint">Must be at least 8 characters long.</span>
+            <input
+              type="password"
+              id="register-password"
+              name="password"
+              class="input"
+              required
+              minlength="8"
+              autocomplete="new-password"
+              placeholder="Create a strong password"
+              aria-describedby="register-password-hint"
+              data-error="register-password-error"
+            />
+            <span id="register-password-error" class="error-msg">Password must be at least 8 characters long.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="register-submit">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
