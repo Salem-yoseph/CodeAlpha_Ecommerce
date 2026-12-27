@@ -603,7 +603,7 @@
           </div>
           <div class="footer-bottom">
             <span>&copy; ${new Date().getFullYear()} Vero Goods. Built with Express, SQLite &amp; Vanilla JS.</span>
-            <span>CodeAlpha Full-Stack E-commerce</span>
+            <span>Full-Stack E-commerce Store</span>
           </div>
         </div>
       </footer>

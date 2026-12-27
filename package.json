@@ -1,5 +1,5 @@
 {
-  "name": "codealpha-ecommerce",
+  "name": "silver-ecommerce",
   "version": "1.0.0",
   "description": "Full-stack responsive e-commerce store built with HTML, CSS, JavaScript, Node.js, Express.js, and SQLite.",
   "main": "backend/server.js",

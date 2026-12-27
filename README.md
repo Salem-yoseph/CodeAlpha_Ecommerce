@@ -35,7 +35,7 @@ A complete, modern, responsive full-stack e-commerce web application built with 
 ## Project Structure
 
 ```text
-CodeAlpha_Ecommerce/
+silver_Ecommerce/
 ├── .env.example
 ├── .gitignore
 ├── package.json
@@ -108,8 +108,8 @@ Tables are created automatically on startup if they do not exist, and 10 sample 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Salem-yoseph/CodeAlpha_Ecommerce.git
-   cd CodeAlpha_Ecommerce
+   git clone https://github.com/Salem-yoseph/silver_Ecommerce.git
+   cd silver_Ecommerce
    ```
 
 2. **Install dependencies**
